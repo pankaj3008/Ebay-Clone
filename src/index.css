@@ -1,0 +1,210 @@
+/* @font-face {
+  font-family: 'Market Sans';
+  src: url('./fonts/MarketSans-SemiBold.ttf') format('truetype');
+  font-style: normal;
+} */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+body {
+  background-color: #f5f5f5;
+  /* padding-top: 80px; */
+}
+
+
+.mySwiper {
+  width: 100%;
+  height: auto;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  color: #000 !important;
+  z-index: 10;
+  transition: opacity 0.3s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  opacity: 0.7;
+}
+
+.swiper-pagination-bullet {
+  background: #ccc;
+  opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+  background: #000 !important;
+}
+
+/* src/components/EasyShoppingCard.css */
+
+.easy-shopping-card {
+  background-color: #f7f7f7 !important; 
+  padding: 1.5rem 2rem !important; 
+}
+/* Styling for the container box to make it look like a floating dialog/popover */
+.country-selector-box {
+    background-color: white;
+    max-width: 1000px; /* Limit the width */
+    margin: 50px auto; /* Center the box */
+    border: 1px solid #ccc;
+}
+
+/* Styling for an individual country entry */
+.country-item {
+    display: flex;
+    align-items: center;
+    padding: 4px 8px; /* Vertical and horizontal padding */
+    cursor: pointer;
+    border-radius: 4px; /* Slight rounding for hover effect */
+    transition: background-color 0.15s ease-in-out;
+    margin-bottom: 4px; /* Space between items */
+}
+
+/* Hover state for user interaction */
+.country-item:hover {
+    background-color: #f0f0f0; /* Light gray background on hover */
+}
+
+/* Styling the flag icon (using emojis in this example) */
+.flag-icon {
+    font-size: 1.25rem; /* Make the emoji/flag larger */
+    margin-right: 12px;
+    line-height: 1; /* Helps with vertical alignment */
+    width: 24px; /* Ensures flags align nicely */
+    text-align: center;
+}
+
+/* Styling for the country name text */
+.country-name {
+    font-size: 0.95rem;
+    color: #333;
+}
+
+/* Adjust column padding for tighter grid look */
+.country-column {
+    padding-left: 10px !important;
+    padding-right: 10px !important;
+}
+
+/* Ensure no default list-style or excessive padding/margin */
+.container-fluid, .row {
+    padding: 0;
+    margin: 0;
+}
+
+.ebay-blue-bg {
+  background-color: #dce9fd;
+}
+
+.ebay-logo {
+  width: 120px;
+  margin-right: 25px;
+}
+
+.search-box-custom {
+  display: flex;
+  align-items: center;
+  background-color: #f9f9f9;
+  border-radius: 30px;
+  padding: 10px 20px;
+  width: 100%;
+}
+
+.search-box-custom input {
+  border: none;
+  outline: none;
+  background: transparent;
+}
+
+.search-btn-custom {
+  background-color: #0064d2;
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.browse-icon-wrapper {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background-color: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  color: #111;
+  margin-bottom: 10px;
+  transition: transform 0.3s, background-color 0.3s;
+  text-decoration: none;
+  color: inherit;
+}
+
+.browse-icon-wrapper:hover {
+  background-color: #e2ecff;
+  transform: scale(1.1);
+}
+
+.feedback-btn {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  background-color: #0064d2;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 5px 0 0 5px;
+  cursor: pointer;
+  font-size: 14px;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  z-index: 1000;
+  font-weight: bold;
+}
+
+.user-card-container {
+  /* Enforces the size constraint */
+  width: 180px;
+  height: 150px;
+  /* overflow: hidden; */
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1050;
+}
+
+.user-card-container .card {
+  /* Ensures the card fits within the container and has rounded corners */
+  border-radius: 15px;
+}
+
+.user-icon-placeholder {
+  /* Styles the gray circular icon placeholder */
+  width: 50px;
+  height: 50px;
+   /* Light gray color */
+  border-radius: 50%;
+  /* Optional: Center the white silhouette icon if you add one */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

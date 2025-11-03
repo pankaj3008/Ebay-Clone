@@ -1,0 +1,2 @@
+- [x] Fix cart popup delete icon not working due to mouse leave hiding the popup before click is processed
+- [x] Add a timeout to the mouse leave handler to allow clicks to process
